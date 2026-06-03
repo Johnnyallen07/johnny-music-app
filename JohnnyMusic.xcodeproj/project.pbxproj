@@ -8,30 +8,30 @@
 
 /* Begin PBXBuildFile section */
 		000000000000000000000101 /* JohnnyMusicApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000201 /* JohnnyMusicApp.swift */; };
-		000000000000000000000102 /* MusicTrack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000202 /* MusicTrack.swift */; };
-		000000000000000000000103 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000203 /* AppSettings.swift */; };
-		000000000000000000000104 /* MusicAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000204 /* MusicAPI.swift */; };
-		000000000000000000000105 /* MusicLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000205 /* MusicLibrary.swift */; };
-		000000000000000000000106 /* DownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000206 /* DownloadManager.swift */; };
-		000000000000000000000107 /* AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000207 /* AudioPlayer.swift */; };
-		000000000000000000000108 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000208 /* ContentView.swift */; };
-		000000000000000000000109 /* TrackRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000209 /* TrackRow.swift */; };
-		00000000000000000000010A /* MiniPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000020A /* MiniPlayer.swift */; };
-		00000000000000000000010B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000020B /* SettingsView.swift */; };
+		000000000000000000000102 /* Models/MusicTrack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000202 /* Models/MusicTrack.swift */; };
+		000000000000000000000103 /* Services/AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000203 /* Services/AppSettings.swift */; };
+		000000000000000000000104 /* Services/MusicAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000204 /* Services/MusicAPI.swift */; };
+		000000000000000000000105 /* Services/MusicLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000205 /* Services/MusicLibrary.swift */; };
+		000000000000000000000106 /* Services/DownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000206 /* Services/DownloadManager.swift */; };
+		000000000000000000000107 /* Services/AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000207 /* Services/AudioPlayer.swift */; };
+		000000000000000000000108 /* Views/ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000208 /* Views/ContentView.swift */; };
+		000000000000000000000109 /* Views/TrackRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000209 /* Views/TrackRow.swift */; };
+		00000000000000000000010A /* Views/MiniPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000020A /* Views/MiniPlayer.swift */; };
+		00000000000000000000010B /* Views/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000020B /* Views/SettingsView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		000000000000000000000201 /* JohnnyMusicApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JohnnyMusicApp.swift; sourceTree = "<group>"; };
-		000000000000000000000202 /* MusicTrack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/MusicTrack.swift; sourceTree = "<group>"; };
-		000000000000000000000203 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/AppSettings.swift; sourceTree = "<group>"; };
-		000000000000000000000204 /* MusicAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/MusicAPI.swift; sourceTree = "<group>"; };
-		000000000000000000000205 /* MusicLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/MusicLibrary.swift; sourceTree = "<group>"; };
-		000000000000000000000206 /* DownloadManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/DownloadManager.swift; sourceTree = "<group>"; };
-		000000000000000000000207 /* AudioPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/AudioPlayer.swift; sourceTree = "<group>"; };
-		000000000000000000000208 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ContentView.swift; sourceTree = "<group>"; };
-		000000000000000000000209 /* TrackRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/TrackRow.swift; sourceTree = "<group>"; };
-		00000000000000000000020A /* MiniPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/MiniPlayer.swift; sourceTree = "<group>"; };
-		00000000000000000000020B /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/SettingsView.swift; sourceTree = "<group>"; };
+		000000000000000000000202 /* Models/MusicTrack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/MusicTrack.swift; sourceTree = "<group>"; };
+		000000000000000000000203 /* Services/AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/AppSettings.swift; sourceTree = "<group>"; };
+		000000000000000000000204 /* Services/MusicAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/MusicAPI.swift; sourceTree = "<group>"; };
+		000000000000000000000205 /* Services/MusicLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/MusicLibrary.swift; sourceTree = "<group>"; };
+		000000000000000000000206 /* Services/DownloadManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/DownloadManager.swift; sourceTree = "<group>"; };
+		000000000000000000000207 /* Services/AudioPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/AudioPlayer.swift; sourceTree = "<group>"; };
+		000000000000000000000208 /* Views/ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ContentView.swift; sourceTree = "<group>"; };
+		000000000000000000000209 /* Views/TrackRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/TrackRow.swift; sourceTree = "<group>"; };
+		00000000000000000000020A /* Views/MiniPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/MiniPlayer.swift; sourceTree = "<group>"; };
+		00000000000000000000020B /* Views/SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/SettingsView.swift; sourceTree = "<group>"; };
 		00000000000000000000020C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		00000000000000000000020D /* JohnnyMusic.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JohnnyMusic.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -59,16 +59,16 @@
 			isa = PBXGroup;
 			children = (
 				000000000000000000000201 /* JohnnyMusicApp.swift */,
-				000000000000000000000202 /* MusicTrack.swift */,
-				000000000000000000000203 /* AppSettings.swift */,
-				000000000000000000000204 /* MusicAPI.swift */,
-				000000000000000000000205 /* MusicLibrary.swift */,
-				000000000000000000000206 /* DownloadManager.swift */,
-				000000000000000000000207 /* AudioPlayer.swift */,
-				000000000000000000000208 /* ContentView.swift */,
-				000000000000000000000209 /* TrackRow.swift */,
-				00000000000000000000020A /* MiniPlayer.swift */,
-				00000000000000000000020B /* SettingsView.swift */,
+				000000000000000000000202 /* Models/MusicTrack.swift */,
+				000000000000000000000203 /* Services/AppSettings.swift */,
+				000000000000000000000204 /* Services/MusicAPI.swift */,
+				000000000000000000000205 /* Services/MusicLibrary.swift */,
+				000000000000000000000206 /* Services/DownloadManager.swift */,
+				000000000000000000000207 /* Services/AudioPlayer.swift */,
+				000000000000000000000208 /* Views/ContentView.swift */,
+				000000000000000000000209 /* Views/TrackRow.swift */,
+				00000000000000000000020A /* Views/MiniPlayer.swift */,
+				00000000000000000000020B /* Views/SettingsView.swift */,
 				00000000000000000000020C /* Info.plist */,
 			);
 			path = JohnnyMusic;
@@ -152,16 +152,16 @@
 			buildActionMask = 2147483647;
 			files = (
 				000000000000000000000101 /* JohnnyMusicApp.swift in Sources */,
-				000000000000000000000102 /* MusicTrack.swift in Sources */,
-				000000000000000000000103 /* AppSettings.swift in Sources */,
-				000000000000000000000104 /* MusicAPI.swift in Sources */,
-				000000000000000000000105 /* MusicLibrary.swift in Sources */,
-				000000000000000000000106 /* DownloadManager.swift in Sources */,
-				000000000000000000000107 /* AudioPlayer.swift in Sources */,
-				000000000000000000000108 /* ContentView.swift in Sources */,
-				000000000000000000000109 /* TrackRow.swift in Sources */,
-				00000000000000000000010A /* MiniPlayer.swift in Sources */,
-				00000000000000000000010B /* SettingsView.swift in Sources */,
+				000000000000000000000102 /* Models/MusicTrack.swift in Sources */,
+				000000000000000000000103 /* Services/AppSettings.swift in Sources */,
+				000000000000000000000104 /* Services/MusicAPI.swift in Sources */,
+				000000000000000000000105 /* Services/MusicLibrary.swift in Sources */,
+				000000000000000000000106 /* Services/DownloadManager.swift in Sources */,
+				000000000000000000000107 /* Services/AudioPlayer.swift in Sources */,
+				000000000000000000000108 /* Views/ContentView.swift in Sources */,
+				000000000000000000000109 /* Views/TrackRow.swift in Sources */,
+				00000000000000000000010A /* Views/MiniPlayer.swift in Sources */,
+				00000000000000000000010B /* Views/SettingsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -291,6 +291,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = CFX3YAQ7L8;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = JohnnyMusic/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -315,6 +316,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = CFX3YAQ7L8;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = JohnnyMusic/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
